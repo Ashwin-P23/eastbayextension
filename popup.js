@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const statusText = document.getElementById('statusText');
 
   // Initialize with provided API key (hidden from user)
-  const apiKey = 'AIzaSyBFX_zZLvlps0xMnC7Ni7SfkTSRVZ-y7FY';
+  const apiKey = 'xxxxxx';
   const youtubeAPI = new YouTubeAPI(apiKey);
 
   // Load saved toggle state
